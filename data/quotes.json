@@ -1,6 +1,6 @@
 {
   "source": "sina",
-  "updated_at": "2026-11-28T06:10:58Z",
+  "updated_at": "2026-11-28T16:37:07Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
@@ -44,14 +44,14 @@
       "changePct": 0.84
     },
     "b_DAX": {
-      "price": 25432.6094,
-      "change": 217.09,
-      "changePct": 0.86
+      "price": 25441.2402,
+      "change": 225.72,
+      "changePct": 0.9
     },
     "b_CAC": {
-      "price": 8163.3296,
-      "change": 54.59,
-      "changePct": 0.67
+      "price": 8156.0898,
+      "change": 47.35,
+      "changePct": 0.58
     },
     "b_SMI": {
       "price": 11929.8,
