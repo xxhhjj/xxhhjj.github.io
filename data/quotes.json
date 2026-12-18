@@ -1,22 +1,22 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-18T17:21:23Z",
+  "updated_at": "2026-12-18T23:20:07Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
-      "price": 7312.22,
-      "change": 115.62,
-      "changePct": 1.61
+      "price": 7301.33,
+      "change": 104.73,
+      "changePct": 1.46
     },
     "gb_$dji": {
-      "price": 49809.1914,
-      "change": 835.4,
-      "changePct": 1.71
+      "price": 49574.6289,
+      "change": 600.84,
+      "changePct": 1.23
     },
     "gb_$ixic": {
-      "price": 24811.9339,
-      "change": 391.7587,
-      "changePct": 1.6
+      "price": 24888.1794,
+      "change": 468.0042,
+      "changePct": 1.92
     },
     "b_SPTSX": {
       "price": 29761.28,
@@ -29,9 +29,9 @@
       "changePct": 0.58
     },
     "b_IBOV": {
-      "price": 164858.97,
-      "change": -167.22,
-      "changePct": -0.1
+      "price": 165023.16,
+      "change": -3.03,
+      "changePct": -0.0
     },
     "b_MERVAL": {
       "price": 1791046.0,
