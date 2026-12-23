@@ -1,22 +1,22 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-23T09:04:18Z",
+  "updated_at": "2026-12-23T15:28:36Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
-      "price": 7318.07,
-      "change": -31.09,
-      "changePct": -0.42
+      "price": 7322.1,
+      "change": 4.03,
+      "changePct": 0.06
     },
     "gb_$dji": {
-      "price": 49781.2305,
-      "change": -18.6,
-      "changePct": -0.04
+      "price": 49841.0781,
+      "change": 59.85,
+      "changePct": 0.12
     },
     "gb_$ixic": {
-      "price": 24745.9796,
-      "change": -271.3042,
-      "changePct": -1.08
+      "price": 24802.8886,
+      "change": 56.909,
+      "changePct": 0.23
     },
     "b_SPTSX": {
       "price": 29761.28,
@@ -29,9 +29,9 @@
       "changePct": 0.58
     },
     "b_IBOV": {
-      "price": 165731.37,
-      "change": -1657.03,
-      "changePct": -0.99
+      "price": 165991.63,
+      "change": 46.76,
+      "changePct": 0.03
     },
     "b_MERVAL": {
       "price": 1791046.0,
@@ -39,19 +39,19 @@
       "changePct": 1.31
     },
     "b_UKX": {
-      "price": 10851.92,
-      "change": 49.6,
-      "changePct": 0.46
+      "price": 10941.67,
+      "change": 139.35,
+      "changePct": 1.29
     },
     "b_DAX": {
-      "price": 26205.3906,
-      "change": 265.46,
-      "changePct": 1.02
+      "price": 26389.8105,
+      "change": 449.88,
+      "changePct": 1.73
     },
     "b_CAC": {
-      "price": 8316.5,
-      "change": 49.41,
-      "changePct": 0.6
+      "price": 8375.46,
+      "change": 108.37,
+      "changePct": 1.31
     },
     "b_SMI": {
       "price": 11929.8,
@@ -59,19 +59,19 @@
       "changePct": 0.45
     },
     "b_AEX": {
-      "price": 1130.45,
-      "change": 4.51,
-      "changePct": 0.4
+      "price": 1135.26,
+      "change": 9.32,
+      "changePct": 0.83
     },
     "b_FTSEMIB": {
-      "price": 51137.47,
-      "change": 502.1,
-      "changePct": 0.99
+      "price": 51318.22,
+      "change": 682.85,
+      "changePct": 1.35
     },
     "b_IBEX": {
-      "price": 19444.21,
-      "change": 144.1,
-      "changePct": 0.75
+      "price": 19527.99,
+      "change": 227.88,
+      "changePct": 1.18
     },
     "b_OMX": {
       "price": 2644.62,
@@ -94,14 +94,14 @@
       "changePct": 0.39
     },
     "b_INDEXCF": {
-      "price": 2177.5,
-      "change": 14.08,
-      "changePct": 0.65
+      "price": 2187.11,
+      "change": 23.69,
+      "changePct": 1.1
     },
     "b_SX5E": {
-      "price": 6222.22,
-      "change": 49.18,
-      "changePct": 0.8
+      "price": 6254.44,
+      "change": 81.4,
+      "changePct": 1.32
     },
     "b_JALSH": {
       "price": 106700.1,
@@ -109,9 +109,9 @@
       "changePct": 0.85
     },
     "b_CASE": {
-      "price": 50792.2,
-      "change": 182.9,
-      "changePct": 0.36
+      "price": 50806.1,
+      "change": 196.8,
+      "changePct": 0.39
     },
     "s_sh000001": {
       "price": 3578.6268,
@@ -149,14 +149,14 @@
       "changePct": 0.27
     },
     "b_SENSEX": {
-      "price": 82996.31,
-      "change": 164.75,
-      "changePct": 0.2
+      "price": 82815.05,
+      "change": -16.51,
+      "changePct": -0.02
     },
     "b_JCI": {
-      "price": 5196.437,
-      "change": 9.99,
-      "changePct": 0.19
+      "price": 5189.2051,
+      "change": -2.29,
+      "changePct": -0.04
     },
     "b_FBMKLCI": {
       "price": 1609.03,
@@ -174,9 +174,9 @@
       "changePct": -0.68
     },
     "b_KSE100": {
-      "price": 167707.442,
-      "change": 199.71,
-      "changePct": 0.12
+      "price": 167471.1799,
+      "change": -36.55,
+      "changePct": -0.02
     },
     "b_VNINDEX": {
       "price": 1670.79,
@@ -184,9 +184,9 @@
       "changePct": 0.61
     },
     "b_XU100": {
-      "price": 10966.22,
-      "change": 36.63,
-      "changePct": 0.34
+      "price": 10949.43,
+      "change": 19.84,
+      "changePct": 0.18
     },
     "b_SASEIDX": {
       "price": 11229.54,
