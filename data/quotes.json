@@ -1,6 +1,6 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-22T21:13:50Z",
+  "updated_at": "2026-12-23T04:42:26Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
@@ -114,29 +114,29 @@
       "changePct": 0.39
     },
     "s_sh000001": {
-      "price": 3603.0574,
-      "change": -21.2039,
-      "changePct": -0.59
+      "price": 3591.5605,
+      "change": -11.4969,
+      "changePct": -0.32
     },
     "s_sz399001": {
-      "price": 10621.37,
-      "change": -211.662,
-      "changePct": -1.95
+      "price": 10546.35,
+      "change": -75.02,
+      "changePct": -0.71
     },
     "int_hangseng": {
-      "price": 22230.68,
-      "change": 15.88,
-      "changePct": 0.07
+      "price": 22707.79,
+      "change": 477.11,
+      "changePct": 2.15
     },
     "b_NKY": {
-      "price": 61013.53,
-      "change": -425.23,
-      "changePct": -0.69
+      "price": 60363.9,
+      "change": -649.63,
+      "changePct": -1.06
     },
     "b_KOSPI": {
-      "price": 5173.41,
-      "change": -116.93,
-      "changePct": -2.21
+      "price": 5210.59,
+      "change": 37.18,
+      "changePct": 0.72
     },
     "b_TWSE": {
       "price": 25580.32,
@@ -149,14 +149,14 @@
       "changePct": 0.27
     },
     "b_SENSEX": {
-      "price": 82831.56,
-      "change": -446.26,
-      "changePct": -0.54
+      "price": 82697.9922,
+      "change": -133.57,
+      "changePct": -0.16
     },
     "b_JCI": {
-      "price": 5186.4502,
-      "change": -5.38,
-      "changePct": -0.1
+      "price": 5220.936,
+      "change": 34.49,
+      "changePct": 0.66
     },
     "b_FBMKLCI": {
       "price": 1609.03,
@@ -199,9 +199,9 @@
       "changePct": 0.2
     },
     "b_AS51": {
-      "price": 8890.6,
-      "change": 15.3,
-      "changePct": 0.17
+      "price": 8986.8,
+      "change": 96.2,
+      "changePct": 1.08
     },
     "b_NZSE50FG": {
       "price": 13132.56,
