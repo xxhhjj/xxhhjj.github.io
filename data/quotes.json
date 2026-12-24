@@ -1,22 +1,22 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-24T15:23:41Z",
+  "updated_at": "2026-12-24T20:59:58Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
-      "price": 7426.24,
-      "change": 47.8,
-      "changePct": 0.65
+      "price": 7430.93,
+      "change": 52.49,
+      "changePct": 0.71
     },
     "gb_$dji": {
-      "price": 50458.3711,
-      "change": 351.91,
-      "changePct": 0.7
+      "price": 50539.1484,
+      "change": 432.69,
+      "changePct": 0.86
     },
     "gb_$ixic": {
-      "price": 25216.0869,
-      "change": 187.1245,
-      "changePct": 0.75
+      "price": 25187.1508,
+      "change": 158.1884,
+      "changePct": 0.63
     },
     "b_SPTSX": {
       "price": 29761.28,
@@ -94,14 +94,14 @@
       "changePct": 0.39
     },
     "b_INDEXCF": {
-      "price": 2183.15,
-      "change": -9.33,
-      "changePct": -0.43
+      "price": 2181.38,
+      "change": -11.1,
+      "changePct": -0.51
     },
     "b_SX5E": {
-      "price": 6257.2,
-      "change": 15.69,
-      "changePct": 0.25
+      "price": 6241.5,
+      "change": 68.47,
+      "changePct": 1.11
     },
     "b_JALSH": {
       "price": 106700.1,
