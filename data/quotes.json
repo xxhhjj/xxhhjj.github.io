@@ -1,6 +1,6 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-25T15:27:04Z",
+  "updated_at": "2026-12-25T21:05:14Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
@@ -94,9 +94,9 @@
       "changePct": 0.39
     },
     "b_INDEXCF": {
-      "price": 2204.0,
-      "change": 26.74,
-      "changePct": 1.23
+      "price": 2205.35,
+      "change": 28.09,
+      "changePct": 1.29
     },
     "b_SX5E": {
       "price": 6241.5,
