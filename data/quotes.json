@@ -1,6 +1,6 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-24T20:59:58Z",
+  "updated_at": "2026-12-25T04:33:03Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
@@ -114,14 +114,14 @@
       "changePct": -0.09
     },
     "s_sh000001": {
-      "price": 3583.7241,
-      "change": 5.0973,
-      "changePct": 0.14
+      "price": 3568.5072,
+      "change": -15.2169,
+      "changePct": -0.42
     },
     "s_sz399001": {
-      "price": 10478.06,
-      "change": 40.771,
-      "changePct": 0.39
+      "price": 10358.98,
+      "change": -119.081,
+      "changePct": -1.14
     },
     "int_hangseng": {
       "price": 22697.41,
@@ -129,9 +129,9 @@
       "changePct": 0.46
     },
     "b_NKY": {
-      "price": 60615.17,
-      "change": 418.54,
-      "changePct": 0.7
+      "price": 60293.04,
+      "change": -322.35,
+      "changePct": -0.53
     },
     "b_KOSPI": {
       "price": 5246.43,
