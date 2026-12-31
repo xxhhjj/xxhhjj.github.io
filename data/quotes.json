@@ -1,22 +1,22 @@
 {
   "source": "sina",
-  "updated_at": "2026-12-30T19:00:03Z",
+  "updated_at": "2026-12-31T00:52:42Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
-      "price": 7317.55,
-      "change": -75.85,
-      "changePct": -1.03
+      "price": 7331.44,
+      "change": -61.96,
+      "changePct": -0.84
     },
     "gb_$dji": {
-      "price": 49944.6992,
-      "change": -511.24,
-      "changePct": -1.01
+      "price": 49962.5117,
+      "change": -493.43,
+      "changePct": -0.98
     },
     "gb_$ixic": {
-      "price": 24647.8928,
-      "change": -288.4393,
-      "changePct": -1.16
+      "price": 24729.8185,
+      "change": -206.5136,
+      "changePct": -0.83
     },
     "b_SPTSX": {
       "price": 29761.28,
@@ -29,9 +29,9 @@
       "changePct": 0.58
     },
     "b_IBOV": {
-      "price": 168150.44,
-      "change": -74.49,
-      "changePct": -0.04
+      "price": 168097.87,
+      "change": -127.06,
+      "changePct": -0.08
     },
     "b_MERVAL": {
       "price": 1791046.0,
@@ -199,9 +199,9 @@
       "changePct": 0.2
     },
     "b_AS51": {
-      "price": 9075.8,
-      "change": -2.2,
-      "changePct": -0.02
+      "price": 9011.3,
+      "change": -64.5,
+      "changePct": -0.71
     },
     "b_NZSE50FG": {
       "price": 13132.56,
