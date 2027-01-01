@@ -1,6 +1,6 @@
 {
   "source": "sina",
-  "updated_at": "2027-01-01T01:10:57Z",
+  "updated_at": "2027-01-01T12:08:30Z",
   "count": 41,
   "quotes": {
     "b_SPX": {
@@ -39,9 +39,9 @@
       "changePct": 1.31
     },
     "b_UKX": {
-      "price": 10963.9297,
-      "change": 15.3,
-      "changePct": 0.14
+      "price": 10960.29,
+      "change": 11.66,
+      "changePct": 0.11
     },
     "b_DAX": {
       "price": 26585.0605,
@@ -149,9 +149,9 @@
       "changePct": 0.27
     },
     "b_SENSEX": {
-      "price": 82249.19,
-      "change": 702.77,
-      "changePct": 0.86
+      "price": 82154.55,
+      "change": -94.64,
+      "changePct": -0.12
     },
     "b_JCI": {
       "price": 5151.4888,
@@ -174,9 +174,9 @@
       "changePct": -0.68
     },
     "b_KSE100": {
-      "price": 168254.7488,
-      "change": 1193.91,
-      "changePct": 0.71
+      "price": 168768.4839,
+      "change": 513.74,
+      "changePct": 0.31
     },
     "b_VNINDEX": {
       "price": 1670.79,
